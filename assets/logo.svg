@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="100%" stop-color="#0B3B36"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6C983"/>
+      <stop offset="50%" stop-color="#C59B49"/>
+      <stop offset="100%" stop-color="#9E762F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#C59B49" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C59B49" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="url(#bgGrad)"/>
+  <circle cx="120" cy="112" r="96" fill="url(#halo)"/>
+  <!-- Andalusian Octagram -->
+  <g transform="translate(120,120)" fill="none" stroke="url(#goldGrad)">
+    <rect x="-66" y="-66" width="132" height="132" rx="8" stroke-width="2.6"/>
+    <rect x="-66" y="-66" width="132" height="132" rx="8" stroke-width="2.6" transform="rotate(45)"/>
+    <rect x="-58" y="-58" width="116" height="116" rx="5" stroke-width="1" stroke-opacity="0.65"/>
+    <rect x="-58" y="-58" width="116" height="116" rx="5" stroke-width="1" stroke-opacity="0.65" transform="rotate(45)"/>
+  </g>
+  <!-- Inner Arch -->
+  <path d="M84 156 V108 Q84 82 120 66 Q156 82 156 108 V156 Z" fill="#082825" fill-opacity="0.72" stroke="url(#goldGrad)" stroke-width="1.8"/>
+  <!-- Crescent -->
+  <path d="M128 84 A20 20 0 1 0 132 121 A15.5 15.5 0 1 1 128 84 Z" fill="url(#goldGrad)"/>
+  <!-- Hanging Lantern -->
+  <line x1="120" y1="68" x2="120" y2="82" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <path d="M114 88 Q120 82 126 88 L124 103 Q120 107 116 103 Z" fill="#E6C983" fill-opacity="0.25" stroke="url(#goldGrad)" stroke-width="1.4"/>
+  <circle cx="120" cy="95" r="2.8" fill="#F7E4B2"/>
+  <!-- Stars -->
+  <circle cx="139" cy="88" r="1.8" fill="#E6C983"/>
+  <circle cx="101" cy="97" r="1.4" fill="#E6C983"/>
+  <!-- Open Mushaf -->
+  <g stroke="url(#goldGrad)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 144 Q105 137 120 145 Q135 137 150 144 L145 130 Q132 125 120 132 Q108 125 95 130 Z" fill="#F7F3EB" fill-opacity="0.14"/>
+    <line x1="120" y1="132" x2="120" y2="145"/>
+    <!-- Wooden Stand (Rehal) -->
+    <path d="M104 148 L136 164 M136 148 L104 164" stroke-width="2"/>
+  </g>
+</svg>
