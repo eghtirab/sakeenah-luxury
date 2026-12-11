@@ -1,0 +1,20 @@
+{
+  "name": "سَكِينَة — رفيق قلبك في كل حين",
+  "short_name": "سَكِينَة",
+  "description": "مكتبة أذكار وأدعية قرآنية ومصحف شريف ومسبحة رقمية بهوية بصرية فخمة وهادئة وتعمل دون إنترنت.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0A1628",
+  "theme_color": "#0B3B36",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
